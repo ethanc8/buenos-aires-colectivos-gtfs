@@ -24,6 +24,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          lfs: true
 
       # Zip ONLY the contents of gtfs/, so files are at the root of the archive
       - name: Create ZIP with flat top-level
